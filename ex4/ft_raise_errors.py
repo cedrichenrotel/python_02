@@ -5,10 +5,10 @@
 #                                                      :::      ::::::::    #
 #  ft_raise_errors.py                                :+:      :+:    :+:    #
 #                                                  +:+ +:+         +:+      #
-#  By: cehenrot <cehenrot@student.42lyon.fr>     +#+  +:+       +#+         #
+#  By: cehenrot <cehenrot@student.42.fr>         +#+  +:+       +#+         #
 #                                              +#+#+#+#+#+   +#+            #
 #  Created: 2026/02/26 15:35:46 by cehenrot        #+#    #+#               #
-#  Updated: 2026/02/26 19:08:30 by cehenrot        ###   ########.fr        #
+#  Updated: 2026/02/27 10:49:03 by cehenrot        ###   ########.fr        #
 #                                                                           #
 # ************************************************************************* #
 
