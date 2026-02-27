@@ -5,10 +5,10 @@
 #                                                      :::      ::::::::    #
 #  ft_different_errors.py                            :+:      :+:    :+:    #
 #                                                  +:+ +:+         +:+      #
-#  By: cehenrot <cehenrot@student.42lyon.fr>     +#+  +:+       +#+         #
+#  By: cehenrot <cehenrot@student.42.fr>         +#+  +:+       +#+         #
 #                                              +#+#+#+#+#+   +#+            #
 #  Created: 2026/02/25 17:44:09 by cehenrot        #+#    #+#               #
-#  Updated: 2026/02/26 11:34:17 by cehenrot        ###   ########.fr        #
+#  Updated: 2026/02/27 16:24:55 by cehenrot        ###   ########.fr        #
 #                                                                           #
 # ************************************************************************* #
 def garden_operations() -> None:
@@ -32,7 +32,7 @@ def garden_operations() -> None:
     except FileNotFoundError:
         print("Caught FileNotFoundError: No such file 'missing.txt'")
 
-    print("\nTesting FileNotFoundError...")
+    print("\nTesting KeyError...")
     try:
         garden = {"Oak": 5}
         print(garden["missing_plant"])

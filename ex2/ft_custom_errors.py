@@ -5,10 +5,10 @@
 #                                                      :::      ::::::::    #
 #  ft_custom_errors.py                               :+:      :+:    :+:    #
 #                                                  +:+ +:+         +:+      #
-#  By: cehenrot <cehenrot@student.42lyon.fr>     +#+  +:+       +#+         #
+#  By: cehenrot <cehenrot@student.42.fr>         +#+  +:+       +#+         #
 #                                              +#+#+#+#+#+   +#+            #
 #  Created: 2026/02/26 11:37:23 by cehenrot        #+#    #+#               #
-#  Updated: 2026/02/26 14:20:16 by cehenrot        ###   ########.fr        #
+#  Updated: 2026/02/27 16:26:37 by cehenrot        ###   ########.fr        #
 #                                                                           #
 # ************************************************************************* #
 
@@ -54,7 +54,7 @@ def main():
             test()
         except GardenError as e:
             print(f"Caught a garden error: {e}")
-    print("\nAll custom error types work correctly")
+    print("\nAll custom error types work correctly!")
 
 
 if __name__ == "__main__":
